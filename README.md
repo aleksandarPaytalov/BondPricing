@@ -1,5 +1,3 @@
-# BondPricing TASK
-
 # Bond Pricing Exercise
 
 ## Background
